@@ -1,0 +1,115 @@
+#inicio {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://wallpaperaccess.com/full/210938.jpg');
+    /* URL da imagem de fundo do banner ta tela de inicio*/
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+body {
+    background-color: rgba(227, 244, 255, 0.56);
+}
+
+.section-padding {
+    padding: 5rem 0;
+}
+
+.nav-link {
+    font-weight: 500;
+}
+
+.navbar-nav {
+    gap: 15px;
+}
+
+footer {
+    background-color: #212529;
+}
+
+.card {
+    height: 300px;
+}
+
+.card img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+}
+
+#tecnologia-sociedade,
+#cidadania-digital,
+#blog,
+#futuro-trabalho,
+#educacao-saude {
+    background-color: rgba(227, 244, 255, 0.56);
+    margin-top: 40px;
+}
+
+#futuro-trabalho {
+    margin-top: 30px;
+}
+
+#footer {
+    background-color: rgba(0, 0, 0, 0.75);
+    color: rgb(255, 255, 255);
+}
+
+.intro-img {
+    max-height: 460px;
+    object-fit: cover;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #3636369c;
+    padding: 40px 0;
+    text-align: center;
+    color: #ffffff;
+}
+
+.footer-link {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-link:hover {
+    color: #ffd54f;
+}
+
+.icon-container {
+    position: relative;
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+}
+
+.footer-icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 25px;
+    height: 25px;
+    transition: opacity 0.3s ease;
+}
+
+.icon-default {
+    opacity: 1;
+}
+
+.icon-hover {
+    opacity: 0;
+}
+
+.icon-container:hover .icon-default {
+    opacity: 0;
+}
+
+.icon-container:hover .icon-hover {
+    opacity: 1;
+}
